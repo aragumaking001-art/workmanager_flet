@@ -1,0 +1,23 @@
+py -m PyInstaller --noconfirm --onedir --windowed --icon="app_icon.ico" --collect-all pandas --add-data "assets;assets" work_app.py
+
+py -m PyInstaller --noconsole --splash splash.png --icon=icon.ico --collect-all flet --collect-all pandas --collect-all matplotlib --collect-all pyautogui dashboard_workplace.py
+
+
+
+py -m PyInstaller --noconfirm --onedir --clean --icon=icon.ico --name "dashboard_web" --add-data "assets;assets" --add-data "dashboard;dashboard"  --hidden-import "pandas" "dashboard_web.py"
+
+
+
+エラー表示あり
+python -m PyInstaller --console --splash splash.png --collect-all flet --collect-all pyautogui --icon=app_icon.ico work_app.py
+
+
+python -m PyInstaller --console --splash splash.png --icon=icon.ico --collect-all flet --collect-all pandas --collect-all matplotlib --collect-all pyautogui dashboard.py
+
+
+python -m PyInstaller --onefile --console generate_members_card.py
+
+
+py -m PyInstaller --onefile --console import_models.py
+
+
