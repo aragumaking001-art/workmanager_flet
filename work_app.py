@@ -834,8 +834,8 @@ class WorkApp:
             rng = random.Random(today_str)
             
             # 3. ★ここがポイント：名簿の中から「今日のラッキーさん」を一人選出
-            #lucky_worker_id = rng.choice(worker_ids)
-            lucky_worker_id = "OFF"
+            lucky_worker_id = rng.choice(worker_ids)
+            # lucky_worker_id = "OFF"
 
         show_popup = False 
         if worker_id == lucky_worker_id:
